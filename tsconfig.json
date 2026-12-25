@@ -1,0 +1,8 @@
+{
+  "extends": "../../configs/tsconfig-api-extractor.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "types/",
+  },
+  "include": ["src/index.mts"]
+}

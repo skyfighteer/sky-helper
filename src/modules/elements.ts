@@ -46,7 +46,7 @@ type EventType = "click" | "etc";
 interface BaseExtraProperties {
   classes?: string[];
   style?: Partial<CSSStyleDeclaration>;
-  eventListeners: Record<EventType, () => void>; // todo: options
+  eventListeners?: Record<EventType, () => void>; // todo: options
   innerElement?: HTMLElement;
 }
 

@@ -20,7 +20,7 @@ export declare function arrive(selector: string): Promise<HTMLElement>;
 declare interface BaseExtraProperties {
     classes?: string[];
     style?: Partial<CSSStyleDeclaration>;
-    eventListeners: Record<EventType, () => void>;
+    eventListeners?: Record<EventType, () => void>;
     innerElement?: HTMLElement;
 }
 
